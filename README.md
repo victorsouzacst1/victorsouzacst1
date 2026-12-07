@@ -2,8 +2,8 @@
 
 **`Software Developer`**
 
-My name is Victor, I’m 30 years old, and I am a student in the field of full-stack software development. 
-I have also been looking into learning about AI engineering.
+My name is Victor, I’m 30 years old, and I’m from Brazil. I am a student in the field of full-stack software development and I have also been exploring AI engineering.
+Feel free to check out my profile and connect with me!
 
 ---
 
@@ -75,11 +75,11 @@ I have also been looking into learning about AI engineering.
 />
 <img 
     align="left" 
-    alt="PHP" 
-    title="PHP"
+    alt="Nodejs" 
+    title="Nodejs"
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/nodejs-alt.svg" 
 />
 <img 
     align="left" 
@@ -95,5 +95,34 @@ I have also been looking into learning about AI engineering.
     title="c#"
     width="30px"
     style="padding-right: 10px;"
-    src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Logo_C_sharp.svg/1280px-Logo_C_sharp.svg"
+    src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/csharp.svg"
+/>
+<img
+    align="left"
+    alt="Azure"
+    title="Azure"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/microsoft-azure.svg"
+/>
+
+<br/>
+<br/>
+
+### 📊 Estatísticas
+
+<img
+    align="left"
+    alt="GitHub Stats"
+    height="200"
+    style="padding-right: 10px;"
+    src="https://github-readme-stats.vercel.app/api?username=victorsouzacst1&show_icons=true&theme=tokyonight&include_all_commits=true&locale=en"
+/>
+
+<img
+    align="left"
+    alt="GitHub Stats"
+    height="200"
+    style="padding-right: 10px;"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=victorsouzacst1"
 />
