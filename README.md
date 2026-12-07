@@ -105,24 +105,3 @@ Feel free to check out my profile and connect with me!
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/microsoft-azure.svg"
 />
-
-<br/>
-<br/>
-
-### 📊 Estatísticas
-
-<img
-    align="left"
-    alt="GitHub Stats"
-    height="200"
-    style="padding-right: 10px;"
-    src="https://github-readme-stats.vercel.app/api?username=victorsouzacst1&show_icons=true&theme=tokyonight&include_all_commits=true&locale=en"
-/>
-
-<img
-    align="left"
-    alt="GitHub Stats"
-    height="200"
-    style="padding-right: 10px;"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=victorsouzacst1"
-/>
