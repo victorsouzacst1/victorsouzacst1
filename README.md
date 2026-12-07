@@ -7,7 +7,7 @@ Feel free to check out my profile and connect with me!
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+### 🤖 Languages ​​and technologies
 
 <img 
     align="left" 
